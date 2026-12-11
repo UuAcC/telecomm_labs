@@ -1,4 +1,6 @@
 -- TRUNCATE TABLE calls;
+-- CALL generate_calls(1000000);
+-- CALL generate_calls_2(1000000);
 -- CALL generate_calls_3(1000000);
 
 -- SELECT count(*) FROM calls;
