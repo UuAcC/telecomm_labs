@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "name": "Демонстрационная сеть",
+  "source_id": "S",
+  "sink_id": "T",
+  "nodes": [
+    {"id": "S", "name": "Источник", "x": 80, "y": 220},
+    {"id": "A", "name": "Маршрутизатор A", "x": 300, "y": 100},
+    {"id": "B", "name": "Маршрутизатор B", "x": 300, "y": 350},
+    {"id": "C", "name": "Узел C", "x": 550, "y": 220},
+    {"id": "T", "name": "Сток", "x": 800, "y": 220}
+  ],
+  "edges": [
+    {"id": "E1", "source": "S", "target": "A", "capacity": 100},
+    {"id": "E2", "source": "S", "target": "B", "capacity": 80},
+    {"id": "E3", "source": "A", "target": "C", "capacity": 70},
+    {"id": "E4", "source": "B", "target": "C", "capacity": 60},
+    {"id": "E5", "source": "A", "target": "T", "capacity": 30},
+    {"id": "E6", "source": "C", "target": "T", "capacity": 100},
+    {"id": "E7", "source": "B", "target": "T", "capacity": 20}
+  ]
+}

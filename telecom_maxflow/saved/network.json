@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "name": "Новый проект",
+  "source_id": "N1",
+  "sink_id": "N2",
+  "nodes": [
+    {
+      "id": "N1",
+      "name": "Узел N1",
+      "x": 180.0,
+      "y": 231.0
+    },
+    {
+      "id": "N2",
+      "name": "Узел N2",
+      "x": 707.0,
+      "y": 234.0
+    },
+    {
+      "id": "N3",
+      "name": "Узел N3",
+      "x": 427.0,
+      "y": 399.0
+    },
+    {
+      "id": "N4",
+      "name": "Узел N4",
+      "x": 353.0,
+      "y": 121.0
+    },
+    {
+      "id": "N5",
+      "name": "Узел N5",
+      "x": 271.0,
+      "y": 375.0
+    },
+    {
+      "id": "N6",
+      "name": "Узел N6",
+      "x": 431.0,
+      "y": 271.0
+    },
+    {
+      "id": "N7",
+      "name": "Узел N7",
+      "x": 530.0,
+      "y": 151.0
+    }
+  ],
+  "edges": [
+    {
+      "id": "E1",
+      "source": "N1",
+      "target": "N3",
+      "capacity": 3.0
+    },
+    {
+      "id": "E2",
+      "source": "N1",
+      "target": "N4",
+      "capacity": 11.0
+    },
+    {
+      "id": "E3",
+      "source": "N4",
+      "target": "N7",
+      "capacity": 4.0
+    },
+    {
+      "id": "E4",
+      "source": "N4",
+      "target": "N6",
+      "capacity": 6.0
+    },
+    {
+      "id": "E5",
+      "source": "N1",
+      "target": "N5",
+      "capacity": 4.0
+    },
+    {
+      "id": "E6",
+      "source": "N5",
+      "target": "N6",
+      "capacity": 6.0
+    },
+    {
+      "id": "E7",
+      "source": "N6",
+      "target": "N3",
+      "capacity": 2.0
+    },
+    {
+      "id": "E8",
+      "source": "N3",
+      "target": "N2",
+      "capacity": 10.0
+    },
+    {
+      "id": "E9",
+      "source": "N7",
+      "target": "N2",
+      "capacity": 5.0
+    },
+    {
+      "id": "E10",
+      "source": "N6",
+      "target": "N2",
+      "capacity": 4.0
+    }
+  ]
+}
